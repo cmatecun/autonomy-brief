@@ -53,8 +53,12 @@ LOOKBACK_DAYS = 7
 SKIP_GUARD_DAYS = int(os.environ.get("SKIP_GUARD_DAYS", "3"))
 FORCE_RUN = os.environ.get("FORCE_RUN") == "1"
 
-MODEL_ID = "claude-sonnet-4-5"
-MAX_OUTPUT_TOKENS = 16000
+# claude-sonnet-4-5 was retired 2026-11-30; claude-sonnet-5-5 is its successor.
+MODEL_ID = "claude-sonnet-5-5"
+# Sonnet 5.5 runs adaptive thinking by default (Sonnet 4.5 did not), and those
+# reasoning tokens count against max_tokens. A digest runs ~8-10k tokens, so the
+# budget is raised to leave room for both rather than truncating mid-brief.
+MAX_OUTPUT_TOKENS = 32000
 
 RSS_FEEDS = {
     "AV Market Strategist": "https://avmarketstrategist.substack.com/feed",
@@ -590,18 +594,44 @@ def call_claude(prompt: str) -> str:
     print(f"  Calling Claude ({MODEL_ID}); prompt size: {len(prompt):,} chars")
     t0 = time.monotonic()
 
-    response = client.messages.create(
+    # Streamed so the larger max_tokens stays clear of the HTTP timeout.
+    # fallbacks="default" re-runs the request on another model if a safety
+    # classifier declines this one, rather than returning nothing.
+    with client.beta.messages.stream(
         model=MODEL_ID,
         max_tokens=MAX_OUTPUT_TOKENS,
+        betas=["server-side-fallback-2026-07-01"],
+        fallbacks="default",
         messages=[{"role": "user", "content": prompt}],
-    )
+    ) as stream:
+        response = stream.get_final_message()
 
     elapsed = time.monotonic() - t0
-    print(f"  Claude responded in {elapsed:.1f}s")
+    print(f"  Claude responded in {elapsed:.1f}s (served by {response.model})")
     print(f"  Usage: input={response.usage.input_tokens}, output={response.usage.output_tokens}")
 
+    # Fail loudly instead of committing an empty or half-written digest.
+    if response.stop_reason == "refusal":
+        category = getattr(getattr(response, "stop_details", None), "category", None)
+        raise RuntimeError(
+            f"Claude declined this request (category: {category}), and the "
+            "fallback model declined as well. No digest was produced."
+        )
+    if response.stop_reason == "max_tokens":
+        raise RuntimeError(
+            f"Response hit the {MAX_OUTPUT_TOKENS}-token cap and is truncated. "
+            "Raise MAX_OUTPUT_TOKENS in scripts/generate_digest.py."
+        )
+
     text_parts = [block.text for block in response.content if block.type == "text"]
-    return "\n".join(text_parts).strip()
+    digest = "\n".join(text_parts).strip()
+
+    if not digest:
+        raise RuntimeError(
+            f"Claude returned no text content (stop_reason={response.stop_reason})."
+        )
+
+    return digest
 
 
 # ---------------------------------------------------------------------------
