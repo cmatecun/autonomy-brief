@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T05:04:44.317978+00:00",
+  "last_updated": "2026-12-08T00:59:12.283872+00:00",
   "jobs": [
     {
       "id": "8314252",
@@ -65,6 +65,13 @@
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/5523275"
     },
     {
+      "id": "8448696",
+      "company": "DoorDash",
+      "title": "Product Manager, Regulatory Readiness & Privacy",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8448696"
+    },
+    {
       "id": "8237757",
       "company": "DoorDash",
       "title": "Senior Product Manager, People Product",
@@ -91,13 +98,6 @@
       "title": "Sr Product Manager, Command and Field Operations",
       "location": "Lancaster, TX",
       "url": "https://job-boards.greenhouse.io/kodiak/jobs/4305446009"
-    },
-    {
-      "id": "4308530009",
-      "company": "Kodiak Robotics",
-      "title": "Staff Product Manager",
-      "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/kodiak/jobs/4308530009"
     },
     {
       "id": "4330290009",
@@ -163,11 +163,11 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5213199007?gh_jid=5213199007"
     },
     {
-      "id": "5260766007",
+      "id": "5318017007",
       "company": "Anduril",
       "title": "Head of Production, Imaging",
       "location": "Waltham, Massachusetts, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5260766007?gh_jid=5260766007"
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318017007?gh_jid=5318017007"
     },
     {
       "id": "5273710007",
@@ -184,11 +184,25 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5217197007?gh_jid=5217197007"
     },
     {
+      "id": "5210898007",
+      "company": "Anduril",
+      "title": "Lead Production Technician, Intelligence Systems",
+      "location": "Santa Ana, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5210898007?gh_jid=5210898007"
+    },
+    {
       "id": "5162748007",
       "company": "Anduril",
       "title": "Lead Production Technician, Intelligence Systems ",
       "location": "Ashville, Ohio, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5162748007?gh_jid=5162748007"
+    },
+    {
+      "id": "5246748007",
+      "company": "Anduril",
+      "title": "Lead Product Quality Engineer - Connected Warfare",
+      "location": "Ashville, Ohio, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5246748007?gh_jid=5246748007"
     },
     {
       "id": "5175494007",
@@ -282,11 +296,11 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259093007?gh_jid=5259093007"
     },
     {
-      "id": "5294094007",
+      "id": "5311939007",
       "company": "Anduril",
       "title": "Senior Production Application Engineering",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5294094007?gh_jid=5294094007"
+      "location": "Ashville, Ohio, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311939007?gh_jid=5311939007"
     },
     {
       "id": "5311944007",
@@ -296,18 +310,18 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311944007?gh_jid=5311944007"
     },
     {
-      "id": "5311939007",
-      "company": "Anduril",
-      "title": "Senior Production Application Engineering",
-      "location": "Ashville, Ohio, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311939007?gh_jid=5311939007"
-    },
-    {
       "id": "5295060007",
       "company": "Anduril",
       "title": "Senior Production Application Engineering",
       "location": "Atlanta, Georgia, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5295060007?gh_jid=5295060007"
+    },
+    {
+      "id": "5294094007",
+      "company": "Anduril",
+      "title": "Senior Production Application Engineering",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5294094007?gh_jid=5294094007"
     },
     {
       "id": "5150350007",
@@ -317,11 +331,11 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5150350007?gh_jid=5150350007"
     },
     {
-      "id": "5292298007",
+      "id": "5318030007",
       "company": "Anduril",
       "title": "Senior Production Manager",
       "location": "Waltham, Massachusetts, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5292298007?gh_jid=5292298007"
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318030007?gh_jid=5318030007"
     },
     {
       "id": "5281238007",
@@ -338,25 +352,11 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5279021007?gh_jid=5279021007"
     },
     {
-      "id": "5259047007",
+      "id": "5315962007",
       "company": "Anduril",
-      "title": "Senior Product Manager, Forward Deployed",
-      "location": "Seattle, Washington, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259047007?gh_jid=5259047007"
-    },
-    {
-      "id": "5254920007",
-      "company": "Anduril",
-      "title": "Senior Product Manager, Forward Deployed",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5254920007?gh_jid=5254920007"
-    },
-    {
-      "id": "5296877007",
-      "company": "Anduril",
-      "title": "Senior Product Manager, Forward Deployed",
-      "location": "Honolulu, Hawaii, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296877007?gh_jid=5296877007"
+      "title": "Senior Product Manager, Air Defense Tower Fleet",
+      "location": "Irvine, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5315962007?gh_jid=5315962007"
     },
     {
       "id": "5279294007",
@@ -366,6 +366,20 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5279294007?gh_jid=5279294007"
     },
     {
+      "id": "5259047007",
+      "company": "Anduril",
+      "title": "Senior Product Manager, Forward Deployed",
+      "location": "Seattle, Washington, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259047007?gh_jid=5259047007"
+    },
+    {
+      "id": "5296877007",
+      "company": "Anduril",
+      "title": "Senior Product Manager, Forward Deployed",
+      "location": "Honolulu, Hawaii, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296877007?gh_jid=5296877007"
+    },
+    {
       "id": "5259050007",
       "company": "Anduril",
       "title": "Senior Product Manager, Forward Deployed",
@@ -373,18 +387,11 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5259050007?gh_jid=5259050007"
     },
     {
-      "id": "5283131007",
+      "id": "5254920007",
       "company": "Anduril",
-      "title": "Senior Product Manager, Identity",
-      "location": "Washington, District of Columbia, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283131007?gh_jid=5283131007"
-    },
-    {
-      "id": "5283134007",
-      "company": "Anduril",
-      "title": "Senior Product Manager, Identity",
-      "location": "Boston, Massachusetts, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283134007?gh_jid=5283134007"
+      "title": "Senior Product Manager, Forward Deployed",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5254920007?gh_jid=5254920007"
     },
     {
       "id": "5207998007",
@@ -394,11 +401,25 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5207998007?gh_jid=5207998007"
     },
     {
+      "id": "5283131007",
+      "company": "Anduril",
+      "title": "Senior Product Manager, Identity",
+      "location": "Washington, District of Columbia, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283131007?gh_jid=5283131007"
+    },
+    {
       "id": "5283129007",
       "company": "Anduril",
       "title": "Senior Product Manager, Identity",
       "location": "Seattle, Washington, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283129007?gh_jid=5283129007"
+    },
+    {
+      "id": "5283134007",
+      "company": "Anduril",
+      "title": "Senior Product Manager, Identity",
+      "location": "Boston, Massachusetts, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283134007?gh_jid=5283134007"
     },
     {
       "id": "5232510007",
@@ -415,6 +436,13 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5249218007?gh_jid=5249218007"
     },
     {
+      "id": "5246753007",
+      "company": "Anduril",
+      "title": "Senior Product Quality Engineer",
+      "location": "Ashville, Ohio, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5246753007?gh_jid=5246753007"
+    },
+    {
       "id": "5265970007",
       "company": "Anduril",
       "title": "Senior Product Quality Engineer",
@@ -427,13 +455,6 @@
       "title": "Senior Product Quality Engineer",
       "location": "Ashville, Ohio, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158022007?gh_jid=5158022007"
-    },
-    {
-      "id": "5246753007",
-      "company": "Anduril",
-      "title": "Senior Product Quality Engineer",
-      "location": "Ashville, Ohio, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5246753007?gh_jid=5246753007"
     },
     {
       "id": "5296807007",
@@ -450,11 +471,11 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5247766007?gh_jid=5247766007"
     },
     {
-      "id": "5034173007",
+      "id": "5230684007",
       "company": "Anduril",
-      "title": "Senior Product Quality Engineer - Barracuda",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5034173007?gh_jid=5034173007"
+      "title": "Senior Product Quality Engineer, Anduril Secure Communications",
+      "location": "Ashville, Ohio, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5230684007?gh_jid=5230684007"
     },
     {
       "id": "5201494007",
@@ -462,6 +483,13 @@
       "title": "Senior Product Quality Engineer - Barracuda",
       "location": "Costa Mesa, California, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5201494007?gh_jid=5201494007"
+    },
+    {
+      "id": "5034173007",
+      "company": "Anduril",
+      "title": "Senior Product Quality Engineer - Barracuda",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5034173007?gh_jid=5034173007"
     },
     {
       "id": "5171020007",
@@ -492,6 +520,13 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/4905256007?gh_jid=4905256007"
     },
     {
+      "id": "5263859007",
+      "company": "Anduril",
+      "title": "Senior Product Quality Engineer - EagleEye",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5263859007?gh_jid=5263859007"
+    },
+    {
       "id": "5211053007",
       "company": "Anduril",
       "title": "Senior Product Quality Engineer, Eagle Eye ",
@@ -513,11 +548,11 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5304304007?gh_jid=5304304007"
     },
     {
-      "id": "5230684007",
+      "id": "5314348007",
       "company": "Anduril",
-      "title": "Senior Product Quality Engineer, Intelligence Systems",
-      "location": "Ashville, Ohio, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5230684007?gh_jid=5230684007"
+      "title": "Senior Product Quality Engineer, Lead",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5314348007?gh_jid=5314348007"
     },
     {
       "id": "5205312007",
@@ -562,11 +597,11 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5126769007?gh_jid=5126769007"
     },
     {
-      "id": "5174526007",
+      "id": "5209982007",
       "company": "Anduril",
       "title": "Senior Product Sourcing Engineer",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5174526007?gh_jid=5174526007"
+      "location": "Huntsville, Alabama, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209982007?gh_jid=5209982007"
     },
     {
       "id": "5224110007",
@@ -576,11 +611,18 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5224110007?gh_jid=5224110007"
     },
     {
-      "id": "5209982007",
+      "id": "5174526007",
       "company": "Anduril",
       "title": "Senior Product Sourcing Engineer",
-      "location": "Huntsville, Alabama, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209982007?gh_jid=5209982007"
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5174526007?gh_jid=5174526007"
+    },
+    {
+      "id": "5176743007",
+      "company": "Anduril",
+      "title": "Senior Product Sourcing Engineer, Autonomous Airpower",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5176743007?gh_jid=5176743007"
     },
     {
       "id": "5308201007",
@@ -597,18 +639,18 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5176779007?gh_jid=5176779007"
     },
     {
-      "id": "5209991007",
-      "company": "Anduril",
-      "title": "Senior Product Sourcing Engineer, Core Tech",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209991007?gh_jid=5209991007"
-    },
-    {
       "id": "5049481007",
       "company": "Anduril",
       "title": "Senior Product Sourcing Engineer, Core Tech",
       "location": "Costa Mesa, California, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5049481007?gh_jid=5049481007"
+    },
+    {
+      "id": "5209991007",
+      "company": "Anduril",
+      "title": "Senior Product Sourcing Engineer, Core Tech",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209991007?gh_jid=5209991007"
     },
     {
       "id": "5238353007",
@@ -646,27 +688,6 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5179622007?gh_jid=5179622007"
     },
     {
-      "id": "5248464007",
-      "company": "Anduril",
-      "title": "Senior Product Sourcing Engineer, Intelligence Systems",
-      "location": "Ashville, Ohio, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5248464007?gh_jid=5248464007"
-    },
-    {
-      "id": "5019348007",
-      "company": "Anduril",
-      "title": "Senior Product Sourcing Engineer, Intelligence Systems & Space (Active Clearance)",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5019348007?gh_jid=5019348007"
-    },
-    {
-      "id": "5029719007",
-      "company": "Anduril",
-      "title": "Senior Product Sourcing Engineer, Intelligence Systems & Space (Active Clearance)",
-      "location": "Costa Mesa, California, United States",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5029719007?gh_jid=5029719007"
-    },
-    {
       "id": "5090450007",
       "company": "Anduril",
       "title": "Senior Product Sourcing Engineer, Maritime",
@@ -679,6 +700,27 @@
       "title": "Senior Product Sourcing Engineer, Mission Autonomy",
       "location": "Costa Mesa, California, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5029717007?gh_jid=5029717007"
+    },
+    {
+      "id": "5248464007",
+      "company": "Anduril",
+      "title": "Senior Product Sourcing Engineer, Secure Communications",
+      "location": "Ashville, Ohio, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5248464007?gh_jid=5248464007"
+    },
+    {
+      "id": "5019348007",
+      "company": "Anduril",
+      "title": "Senior Product Sourcing Engineer, Secure Communications & Space (Active Clearance)",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5019348007?gh_jid=5019348007"
+    },
+    {
+      "id": "5029719007",
+      "company": "Anduril",
+      "title": "Senior Product Sourcing Engineer, Secure Communications & Space (Active Clearance)",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5029719007?gh_jid=5029719007"
     },
     {
       "id": "5176758007",
@@ -697,7 +739,7 @@
     {
       "id": "5283928007",
       "company": "Anduril",
-      "title": "Senior Product Test Engineer, Intel Systems Manufacturing",
+      "title": "Senior Product Test Engineer, Secure Communications",
       "location": "Santa Ana, California, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283928007?gh_jid=5283928007"
     },
@@ -721,6 +763,13 @@
       "title": "Senior Software Product Manager, SDK/API",
       "location": "Seattle, Washington, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311913007?gh_jid=5311913007"
+    },
+    {
+      "id": "5120927007",
+      "company": "Anduril",
+      "title": "Software Product Manager, Air Defense",
+      "location": "Irvine, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5120927007?gh_jid=5120927007"
     },
     {
       "id": "5304088007",
@@ -756,6 +805,13 @@
       "title": "Staff Product Sourcing Engineer, Arsenal-1",
       "location": "Ashville, Ohio, United States",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158857007?gh_jid=5158857007"
+    },
+    {
+      "id": "5231686007",
+      "company": "Anduril",
+      "title": "Staff Product Sourcing Engineer, Warfighter Systems",
+      "location": "Costa Mesa, California, United States",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5231686007?gh_jid=5231686007"
     },
     {
       "id": "d4f98411-c289-4ada-993a-e4686ec11852",
