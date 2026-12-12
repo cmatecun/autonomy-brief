@@ -1,0 +1,131 @@
+---
+source: driverless-digest
+from: Harry from The Driverless Digest <thedriverlessdigest@substack.com>
+subject: "Rivian Unveils The D2, Its First Purpose-Built Robotaxi"
+date: 2026-12-11T18:18:08.000Z
+extracted: 2026-12-12T14:08:18.872Z
+---
+
+# Rivian Unveils The D2, Its First Purpose-Built Robotaxi
+
+**From:** Harry from The Driverless Digest <thedriverlessdigest@substack.com>  
+**Date:** 2026-12-11T18:18:08.000Z
+
+---
+
+View this post on the web at https://www.thedriverlessdigest.com/p/rivian-unveils-the-d2-its-first-purpose
+
+Our SF Urban Autonomy Summit lineup keeps growing! We’ve just added Zoox and DoorDash to our January 27 event, joining Waymo, Wayve, Moove, and many others!
+We’ve also extended our special 2-for-1 ticket offer through this weekend! Grab two tickets for the price of one here [ https://substack.com/redirect/3a6779a1-5076-4eb1-89aa-ce636723f012?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]!
+Top Story of the Week
+Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network (link [ https://substack.com/redirect/d970c9b8-597c-433b-8689-befcb4acb15a?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ], no paywall [ https://substack.com/redirect/bb81c56c-45e5-439e-9779-bfd3ecb18797?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]). I’m an R1S owner so I may be biased but I love the look of the R2, and Rivian has done a nice job carrying that design over to the D2. Another cool touch: The front and rear lightbars can glow in different colors to signal that the vehicle is operating without a driver. I haven’t seen any other OEM come up with a solution as elegant as this.
+Rivian describes the D2 as a vehicle built by “reimagining what a vehicle needs when nobody sits behind the wheel and a new passenger gets in every few minutes.” Rivian plans to deploy 50,000 robotaxis on Uber’s rideshare platform over the coming decades. The first phase will put 10,000 autonomous vehicles on the road across multiple cities, beginning with San Francisco and Miami in 2028.
+Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber (link [ https://substack.com/redirect/8b9daa06-75a7-45e3-8d88-3ecf222bb009?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Related: I Tested Rivian’s New Self-Driving...Did They Finally Do It? (link [ https://substack.com/redirect/f7d0d960-e800-43bb-97c7-a5597c1ab787?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]). I applied for early access for point-to-point, but still waiting. But I do know two new R2 owners who were granted access to the program, so will be trying it out for myself soon :-)
+Other Stuff
+Tensor Robocar Enters Production, U.S. Deliveries Late 2027 or Early 2028 (link [ https://substack.com/redirect/0875806b-6e92-4372-99e0-dea606324422?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]). Pretty cool to see another purpose-built AV entering production, but I haven’t seen or heard much about Tensor’s recent mapping and testing efforts. Thus, the timeline seems aggressive to me, especially if we’re talking about actual Level 4 driverless operations and not just vehicle deliveries.
+Series production of its Robocar began on November 28 at VinFast‘s plant in Hai Phong, Vietnam. Customer deliveries will start in the United Arab Emirates in early 2027, “followed by the United States and the European Union,” the company said in a statement on Monday.
+Wing and DoorDash set to scale drone delivery to 10 US metros (link [ https://substack.com/redirect/5cc6687c-0400-4e0e-b992-f4cab0b837d4?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+This will make Wing and DoorDash’s drone delivery network available to 50 communities across 10 US metros in total. The new metros are Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix and Philadelphia, adding to existing operations in three metros.
+Waymo Adds 230 Square Miles Across Five Texas and Florida Cities (link [ https://substack.com/redirect/3bb76ed1-0371-403a-80e9-8c0d624ec120?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]). If you haven’t tried Waymo yet, download the app [ https://substack.com/redirect/6d1a4766-8747-4512-80bf-d8b6b061a1f2?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ] and use my code HARRYLIN9Y for $10 off each of your first two rides ($20 total), and I may get some ride credit too! (only 10 redemptions left).
+Voltera opens 12 charging hubs for robotaxi fleets in 2026 (link [ https://substack.com/redirect/1813cc6f-10df-436c-8919-1c89564d0d77?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Voltera added 12 hubs for robotaxi and electric ride-hail fleets in 2026, moving into Miami, Atlanta and Las Vegas with more than 400 new stalls and 45 MW of capacity. The company expects to finish the year with 26 sites, 822 stalls and over 86 MW, enough for more than 7,300 vehicles.
+Related: Building and Scaling AV Depots with Voltera CEO Frank Reig (link [ https://substack.com/redirect/246bb9ff-524d-460b-ae1e-a8c2c9f9afc0?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+‘Six months ago we came up with depot in a box. Today it’s real. Meet the Aseon Pod’ (link [ https://substack.com/redirect/7c0c9cb8-da22-4978-a737-cd11819ac5e3?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers (link [ https://substack.com/redirect/ad19af90-8881-49f8-9bdb-47d96e2d43a9?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+The London-based startup recently closed a $20 million seed round co-led by Energy Impact Partners, Extantia, and Zero Infinity Partners to build its business. The company will start by buying up grid-connected plots of land in cities and turn them into members-only, depot-style charging sites for professional drivers and fleets.
+🚗 Zoox and DoorDash Join Our San Francisco Urban Autonomy Summit!
+We’re excited to welcome Zoox and DoorDash as partners for our upcoming Urban Autonomy Summit [ https://substack.com/redirect/3a6779a1-5076-4eb1-89aa-ce636723f012?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ] on January 27 in San Francisco, joining a number of other great companies!
+We’re bringing together some of the biggest names in autonomous mobility for an afternoon of panels, networking, and drinks with the people shaping the future of autonomous transportation.
+Last year’s SF summit drew over 600 RSVPs and was standing room only, and this year’s lineup is shaping up to be even better! We've also got one final partner-speaking slot available, reach out if interested.
+🎟️ We’ve extended our 2-for-1 offer through this weekend! Grab a friend or colleague and get two tickets for just $199 total [ https://substack.com/redirect/3a6779a1-5076-4eb1-89aa-ce636723f012?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ].
+‘New Waymo feature shows closures and reroutes, both on the map and as a popup, due to local emergency orders’ (link [ https://substack.com/redirect/0ef371c4-edce-49e6-ab60-ff21e1ffe985?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Tesla launches driverless Cybercab rides in Miami, marking its first expansion outside Texas (link [ https://substack.com/redirect/0e2a25dd-f2da-4710-908c-5afe027bcbeb?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+An Amazon delivery robot was spotted on a test run in a neighborhood in Austin, Texas (link [ https://substack.com/redirect/d9a34ff3-7f70-4bcf-87fd-55454d6173bf?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Driverless baggage robots go to work airside at Heathrow (link [ https://substack.com/redirect/ed30c3a2-062a-46f6-97e6-c836dbccc1c1?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Empiric Earth CEO Zach Greenberger: What 2026 Taught Me About Physical AI (link [ https://substack.com/redirect/0a8810a1-429c-4d1b-983b-a94517bd1bc1?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+David Zipper: Musk is right: Autonomous vehicles will make traffic much worse. But the solution isn’t tunnels; it’s transit + congestion pricing (link [ https://substack.com/redirect/c1abaf57-b89b-4cfe-b796-47cbb3583515?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Related: David Zipper on AVs, Congestion, and the Future of Cities (link [ https://substack.com/redirect/2229ab17-5096-4b6a-a0a3-1b0741a9a86d?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Serve Robotics: With Cartwheel, Shipday and Autolane as the first partners to integrate with our 2,000-robot fleet through our new AV Delivery Developer Portal, any business using these platforms will be able to offer robot delivery to nearby customers in our service areas (link [ https://substack.com/redirect/3ecf0aae-06e5-42f7-99ca-61e920339034?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Related: From Sidewalk Delivery to Physical AI with Serve Robotics CEO Ali Kashani (link [ https://substack.com/redirect/ee33bb1e-3c1d-449d-b675-6d37f67c24c0?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+‘My 45-Minute Interview with the Co-CEO of Waymo’ (link [ https://substack.com/redirect/adba29c3-a099-4804-98c3-a1abad167cbd?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Colorado lawmakers seek new rules for driverless cars (link [ https://substack.com/redirect/09fccd16-9981-47d8-8d76-f01346960bcb?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+State Rep. Chad Clifford, an Arapahoe County Democrat, wants a clear way to issue a traffic ticket when there’s no one behind the wheel.
+Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet (link [ https://substack.com/redirect/7acd9a23-304e-4478-9550-ca982801f130?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Over 220 Million Miles Later: New Swiss Re Study Shows Waymo’s Safety Advantage Sharpened at Commercial Scale (link [ https://substack.com/redirect/59a0f6ee-4601-4c66-a889-390aeab1ee0d?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+May Mobility: Prepping for unsupervised rides in Arlington, Texas (link [ https://substack.com/redirect/15b6e276-56b5-4f4e-9149-d5188525d6c5?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Waymo’s Robotaxi Rollout Is Losing Momentum (link [ https://substack.com/redirect/c778e949-9f55-4455-acf4-9e7c84fd86ea?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ], no paywall [ https://substack.com/redirect/14a6ccc4-0e86-44a1-a0b4-2fce0b607904?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Analysts and companies viewed the autonomous-vehicle bill up for approval in Washington, D.C., as a road map for Democratic-led cities and states looking to safely roll out the cars, said Harry Campbell, founder of the Driverless Digest podcast.
+Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’ (link [ https://substack.com/redirect/0b3f0fb8-2dd3-49a8-96f4-f746c7d5f959?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+The World’s First Autonomous Tracked EV Delivered Packages In Remote Sweden (link [ https://substack.com/redirect/e2296dc2-3bc2-43fc-9b41-b31b1eb0154b?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Related: Einride’s Autonomous Freight Strategy with CTO Henrik Green (link [ https://substack.com/redirect/5433f859-e04e-4eb9-afb1-40d4b13b7b60?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+‘Today, I’m sharing The Driverless Digest podcast episode with Greg Rogers called “What Went Wrong with AVs in DC?”’ (link [ https://substack.com/redirect/fb8aff65-3d07-47e4-b17c-4d12f4437d5c?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]). Thank you Melody for featuring us in your AV Advent calendar. Neat idea!
+Who’s going to be at CES? Putting together our annual AV guide for all the top people, companies, parties and more! Last year the guide reached over 20,000 people! Reach out if you want to sponsor the guide and be featured at the top! (link [ https://substack.com/redirect/df06adb9-38b3-4595-aef8-cc17aabd50a6?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+What else we're reading
+The Las Vegas Robotaxi Showdown: Waymo vs. Zoox vs. Uber (link [ https://substack.com/redirect/369c1b69-2041-479a-8bb8-167e9d75f91d?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]). Our latest article where we compare Waymo, Zoox, and Motional’s competing robotaxi strategies in Las Vegas, exploring Uber’s role, customer acquisition, and who stands to win as the market heats up.
+Understanding AI by Dan Kagan-Kans : Robotaxis could be revolutionary for blind people (link [ https://substack.com/redirect/e4991e64-4a3d-4fb9-9a43-2047edf87f90?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]). Robotaxis have been a game changer for blind and visually impaired riders, especially those with service dogs who often face discrimination from human drivers. But for wheelchair users, the industry is still falling short.
+Waymo argues that it can’t offer wheelchair-accessible robotaxis because suitable EV platforms don’t exist, but that feels like a bit of a cop-out. ALL London black cabs are wheelchair accessible, with most now electric-capable. Surely Waymo and its vehicle partners can figure this out too.
+The bigger challenge, IMO, is securing wheelchairs without a human driver. Even London’s black cabs rely on drivers to help with this, and there’s no simple, widely adopted automated solution yet. That’s a much stronger argument for Waymo to be making.
+One solution in the meantime could be to require Waymo’s paratransit partners to provide comparable levels of service, including similar average ETAs and reliability, or perhaps discounted rides to compensate for longer waits. Outsourcing accessibility shouldn’t mean outsourcing responsibility.
+Joann Muller: Today I published my final newsletter for Axios. I’m retiring this week after almost 44 years in journalism (link [ https://substack.com/redirect/968ec3a8-a246-4d5c-8121-b96e79cddad7?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]). Congrats on a great run Joann!
+What else we're watching/listening to
+Cabless Electric Trucks with Humble Robotics CEO Eyal Cohen (link [ https://substack.com/redirect/bbf7858f-8f9d-4373-8fba-8cd38be510d3?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]). Our latest podcast where we discuss Humble’s approach to building purpose-built, cabless electric trucks, how it could reduce freight costs to $1.50 per mile, and its plans to begin commercial operations in 2027, among other topics.
+Autonomy Insiders by Daniel Abreu Marques : Is Tesla’s Robotaxi Really Unsupervised? | Brad Templeton (link [ https://substack.com/redirect/eb4f6b95-9943-4b67-80a6-43a5e754da92?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Inside Blackstone with Christine Anderson: Uber President and COO Andrew Macdonald on the Future of Driverless Cars (link [ https://substack.com/redirect/fafc5dc1-ca79-4ba5-ac55-dad78b26f6a5?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Unsupervised by Nuro co-founder and co-CEO Dave Ferguson: Uber, Al, and the Future of Mobility with Praveen Neppalli Naga (link [ https://substack.com/redirect/c4eb042a-7903-49f3-8ab5-939ccf3c97e3?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+AVs/Humans behaving badly
+Nearly 30 self-driving Waymo vehicles line up outside NW Miami-Dade home; homeowner seeks answers (link [ https://substack.com/redirect/5a8a1483-8f2e-4978-bedd-ee20421c390d?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+‘Watch Tesla self-driving v14.3.13 ignore a yield sign and drive straight into the path of an oncoming car, nearly causing a head-on collision!’ (link [ https://substack.com/redirect/7f7d703c-d7d8-4c88-94b1-68a7db7ca3af?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]). Feel like Tesla did a pretty good job here, whoever designed this intersection should be fired.
+‘Waymo bullies my Tesla at an intersection and did not move’ (link [ https://substack.com/redirect/56f32e5a-561e-43b0-8e8c-1cd73dcd40d7?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+‘Cybercab involved in a crash in Austin on Oltorf St’ (link [ https://substack.com/redirect/56b9c0cb-5e26-4c19-ac66-0a09046cee12?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Shout-outs
+Big thanks to TDD readers for referring new subscribers. If there’s someone you think would enjoy TDD, feel free to forward this email or use the referral button below, and we’ll make sure to shout out your company.
+Neat Jobs
+2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation at Waymo (link [ https://substack.com/redirect/fdf91b9e-cc2d-472c-b0bd-78f9212dfa99?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]) via Bruce L [ https://substack.com/redirect/501d6de4-8c0f-4821-9b6a-2687b309f3bb?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ].
+PR & Events Program Coordinator at Zoox, via Marisa Wiggam [ https://substack.com/redirect/0a2010d9-cca4-4e12-b371-c383440bbd4a?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ].
+Staff Systems Engineer, Fleet Resiliency at Waymo (link [ https://substack.com/redirect/b079cf9d-1c8b-4ee9-9d53-053f8e7b56fb?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]) via Kimberly Toth [ https://substack.com/redirect/20f83d00-d852-4645-9ac6-809e5918ffed?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ].
+Multiple open roles at Terawatt [ https://substack.com/redirect/82cdec35-f850-4e25-8fb8-036b22b12058?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ] across Finance, Ops, Energy + Utilities, Construction, Legal, and Tech (link [ https://substack.com/redirect/6fe682f0-845f-4fe2-93ce-a2c348a076b8?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Operations Controller at Waymo (link [ https://substack.com/redirect/86f6db89-b104-4b43-8241-ea9bcd6d0d4a?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]) via Becky Smith [ https://substack.com/redirect/30f57d87-c0f2-4e44-8f10-0e8395fc99e8?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ].
+Job Moves
+Ji Y: Symbiotic -> NVIDIA (link [ https://substack.com/redirect/4263d1c3-8759-480c-aa94-e002c229e5fc?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Maggie Zarekarizi: Amazon -> Waymo (link [ https://substack.com/redirect/7444d0d3-1a87-4332-968d-b13c0020d893?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Wonha Chon: Waymo -> Applied Intuition (link [ https://substack.com/redirect/60fdfe1a-c447-4924-b6ca-4e18a7b523c6?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]).
+Until next week :)
+-Harry
+
+Unsubscribe https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cudGhlZHJpdmVybGVzc2RpZ2VzdC5jb20vYWN0aW9uL2Rpc2FibGVfZW1haWw_dG9rZW49ZXlKMWMyVnlYMmxrSWpvek1qZzNNakF6TENKd2IzTjBYMmxrSWpveU1qZzVNRFUwTnpJc0ltbGhkQ0k2TVRjNU56QXhNekE1TlN3aVpYaHdJam94T0RJNE5UUTVNRGsxTENKcGMzTWlPaUp3ZFdJdE16TTVORGs1TXlJc0luTjFZaUk2SW1ScGMyRmliR1ZmWlcxaGFXd2lmUS5aU2VHOTRvQl82aFJxLUh2Q0poYms1cm5ZQzdHWmxQUFJ0Yl9Eel9SWGFFIiwicCI6MjI4OTA1NDcyLCJzIjozMzk0OTkzLCJmIjp0cnVlLCJ1IjozMjg3MjAzLCJpYXQiOjE3OTcwMTMwOTUsImV4cCI6MjExMjU4OTA5NSwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.9sLVV_JWy551pn4PsOTKJMQqst2z60Gcjv4eSU7QLj4?
+
+---
+
+## Links found in email
+
+- https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cudGhlZHJpdmVybGVzc2RpZ2VzdC5jb20vc3Vic2NyaWJlP3V0bV9zb3VyY2U9ZW1haWwmdXRtX2NhbXBhaWduPWVtYWlsLXN1YnNjcmliZSZyPTF5Z2Y3Jm5leHQ9aHR0cHMlM0ElMkYlMkZ3d3cudGhlZHJpdmVybGVzc2RpZ2VzdC5jb20lMkZwJTJGcml2aWFuLXVudmVpbHMtdGhlLWQyLWl0cy1maXJzdC1wdXJwb3NlIiwicCI6MjI4OTA1NDcyLCJzIjozMzk0OTkzLCJmIjp0cnVlLCJ1IjozMjg3MjAzLCJpYXQiOjE3OTcwMTMwOTUsImV4cCI6MjExMjU4OTA5NSwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.vX7c4KKGo0VYLpNb5SMMOp_s6MJppbV6M_R247IN-hE?
+- https://substack.com/app-link/post?publication_id=3394993&post_id=228905472&utm_source=post-email-title&utm_campaign=email-post-title&isFreemail=true&r=1ygf7&token=eyJ1c2VyX2lkIjozMjg3MjAzLCJwb3N0X2lkIjoyMjg5MDU0NzIsImlhdCI6MTc5NzAxMzA5NSwiZXhwIjoxNzk5NjA1MDk1LCJpc3MiOiJwdWItMzM5NDk5MyIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.2Q9Q2hj62iWELmOOKFgSuSCtU8k9C2BoCNnAf1LIV7M
+- https://substack.com/@harrycampbell
+- https://substack.com/app-link/post?publication_id=3394993&post_id=228905472&utm_source=substack&isFreemail=true&submitLike=true&token=eyJ1c2VyX2lkIjozMjg3MjAzLCJwb3N0X2lkIjoyMjg5MDU0NzIsInJlYWN0aW9uIjoi4p2kIiwiaWF0IjoxNzk3MDEzMDk1LCJleHAiOjE3OTk2MDUwOTUsImlzcyI6InB1Yi0zMzk0OTkzIiwic3ViIjoicmVhY3Rpb24ifQ.yJaxD9m4jToYYTnmV2MZdNjUVyQ69rewXSWKUGDT_zc&utm_medium=email&utm_campaign=email-reaction&r=1ygf7
+- https://substack.com/app-link/post?publication_id=3394993&post_id=228905472&utm_source=substack&utm_medium=email&isFreemail=true&comments=true&token=eyJ1c2VyX2lkIjozMjg3MjAzLCJwb3N0X2lkIjoyMjg5MDU0NzIsImlhdCI6MTc5NzAxMzA5NSwiZXhwIjoxNzk5NjA1MDk1LCJpc3MiOiJwdWItMzM5NDk5MyIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.2Q9Q2hj62iWELmOOKFgSuSCtU8k9C2BoCNnAf1LIV7M&r=1ygf7&utm_campaign=email-half-magic-comments&action=post-comment&utm_source=substack&utm_medium=email
+- https://substack.com/app-link/post?publication_id=3394993&post_id=228905472&utm_source=substack&utm_medium=email&utm_content=share&utm_campaign=email-share&action=share&triggerShare=true&isFreemail=true&r=1ygf7&token=eyJ1c2VyX2lkIjozMjg3MjAzLCJwb3N0X2lkIjoyMjg5MDU0NzIsImlhdCI6MTc5NzAxMzA5NSwiZXhwIjoxNzk5NjA1MDk1LCJpc3MiOiJwdWItMzM5NDk5MyIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.2Q9Q2hj62iWELmOOKFgSuSCtU8k9C2BoCNnAf1LIV7M
+- https://open.substack.com/pub/thedriverlessdigest/p/rivian-unveils-the-d2-its-first-purpose?utm_source=substack&utm_medium=email&utm_campaign=email-restack-comment&action=restack-comment&r=1ygf7&token=eyJ1c2VyX2lkIjozMjg3MjAzLCJwb3N0X2lkIjoyMjg5MDU0NzIsImlhdCI6MTc5NzAxMzA5NSwiZXhwIjoxNzk5NjA1MDk1LCJpc3MiOiJwdWItMzM5NDk5MyIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.2Q9Q2hj62iWELmOOKFgSuSCtU8k9C2BoCNnAf1LIV7M&utm_source=substack&utm_medium=email
+- https://open.substack.com/pub/thedriverlessdigest/p/rivian-unveils-the-d2-its-first-purpose?utm_source=email&redirect=app-store-no-desktop&inbox=true&utm_campaign=email-read-in-app
+- https://substack.com/app-link/post?publication_id=3394993&post_id=228905472&utm_source=podcast-email&play_audio=true&r=1ygf7&utm_campaign=email-play-on-substack&token=eyJ1c2VyX2lkIjozMjg3MjAzLCJwb3N0X2lkIjoyMjg5MDU0NzIsImlhdCI6MTc5NzAxMzA5NSwiZXhwIjoxNzk5NjA1MDk1LCJpc3MiOiJwdWItMzM5NDk5MyIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.2Q9Q2hj62iWELmOOKFgSuSCtU8k9C2BoCNnAf1LIV7M&utm_source=substack&utm_medium=email#play
+- https://substack.com/redirect/3a6779a1-5076-4eb1-89aa-ce636723f012?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substackcdn.com/image/fetch/$s_!gUUv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa89b156-9907-4d27-89ed-0fea23c4249f_2048x1146.png
+- https://substack.com/redirect/d970c9b8-597c-433b-8689-befcb4acb15a?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substack.com/redirect/bb81c56c-45e5-439e-9779-bfd3ecb18797?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substack.com/redirect/8b9daa06-75a7-45e3-8d88-3ecf222bb009?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substack.com/redirect/f7d0d960-e800-43bb-97c7-a5597c1ab787?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substackcdn.com/image/fetch/$s_!QlIL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85a5b4b7-76f7-4b55-ada6-1862fafa586e_2048x1365.jpeg
+- https://substack.com/redirect/0875806b-6e92-4372-99e0-dea606324422?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substack.com/redirect/5cc6687c-0400-4e0e-b992-f4cab0b837d4?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substack.com/redirect/3bb76ed1-0371-403a-80e9-8c0d624ec120?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substack.com/redirect/6d1a4766-8747-4512-80bf-d8b6b061a1f2?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substack.com/redirect/1813cc6f-10df-436c-8919-1c89564d0d77?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substack.com/redirect/246bb9ff-524d-460b-ae1e-a8c2c9f9afc0?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substack.com/redirect/7c0c9cb8-da22-4978-a737-cd11819ac5e3?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substack.com/redirect/ad19af90-8881-49f8-9bdb-47d96e2d43a9?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substackcdn.com/image/fetch/$s_!5kIi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd83d8a59-6156-4317-a089-229c81d3a4ef_2048x1152.jpeg
+- https://substack.com/redirect/0ef371c4-edce-49e6-ab60-ff21e1ffe985?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://www.thedriverlessdigest.com/i/228905472?img=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c4e965c-ecc1-4aba-8c2d-61e39d93cf43_945x1782.jpeg
+- https://substack.com/redirect/0e2a25dd-f2da-4710-908c-5afe027bcbeb?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substack.com/redirect/d9a34ff3-7f70-4bcf-87fd-55454d6173bf?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substack.com/redirect/ed30c3a2-062a-46f6-97e6-c836dbccc1c1?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
