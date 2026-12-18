@@ -1,0 +1,44 @@
+---
+source: astral-codex-ten
+from: Astral Codex Ten <astralcodexten@substack.com>
+subject: "Load-Bearing"
+date: 2026-12-17T22:42:33.000Z
+extracted: 2026-12-18T14:08:19.955Z
+---
+
+# Load-Bearing
+
+**From:** Astral Codex Ten <astralcodexten@substack.com>  
+**Date:** 2026-12-17T22:42:33.000Z
+
+---
+
+View this post on the web at https://www.astralcodexten.com/p/load-bearing
+
+I wrote two more short Inkhaven  [ https://substack.com/redirect/ad14dbf5-cc3a-464f-a4f1-610f1fa5c4cb?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ]blog posts than I needed, so I’m publishing them this week as subscriber-only posts.
+I’ve been reading grant applications all month and seeing instances of the word “load-bearing” sprout up like invasive plants in a previously pristine forest.
+The easy conclusion would be that the applications are AI-written. But my organization runs them all through Pangram beforehand, and 9/42 load-bearers get Pangram scores of exactly 0%. So either the far left is right about everything, or this almost-never-seen-before-AI term is starting to creep into human vocabulary. 
+In retrospect, of course it would do that. The anti-AI right coined the term “algorithmic immigrants” [ https://substack.com/redirect/c20f9859-e4c1-4091-8d91-4c57505a6e40?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ] to compare the technology to their favorite bugbear - AI steals your job, replaces your culture, etc. And every time the English language encounters a new group of immigrants, it plunders their vocabulary for useful goodies. When we encountered the Chinese, we got gung ho, chow mein, kowtow, and feng shui. Now we’re encountering Claude, so we get “load-bearing”.
+Load-bearing has, in some sense, always been an English term. But kale has, in some sense, always been a vegetable, yet for some reason everyone started eating it around 2011. In the same way, the AIs’ love of load-bearing has enlightened us meatbags to the value of the term. I have found myself literally, actually, while writing essays, typing the word “load-bearing”, realizing it sounds too AI, and then Googling “what did people use when they wanted to say load-bearing before they had that term?” Google tells me things like “crucial” and “essential”, which aren’t nearly as good - Mark Twain said that “the difference between the right word and the almost-right word is the difference between the lightning and the lightning bug”. “Crucial” and “essential” have been diluted into generic synonyms for “important”; load-bearing still suggests the idea of a small part upon which a larger structure depends. It has a visual panache that the others lack. You can imagine taking out the load-bearing part and seeing the whole edifice crumble around you.
+How should we think about this? Does the combination of AI intelligence and human feedback surface hidden gems, English words that our culture has collectively failed to use to their full potential? Or is it a mere exposure effect, the same way the teens are always coming up with some asinine new slang term (“Let’s all say ‘mogged’ instead of defeated! Let’s say ‘aura’ instead of ‘charisma’! Let’s say ‘bopping the toucan’ instead of ‘having sex’! The olds will be scandalized!”) and if they stick with it long enough, it infects their entire generation? 
+I am encouraged to observe that “load-bearing” is the only AI-sourced term like this. It’s not like we’ve all suddenly learned to love delving, or construct all our sentences as “it’s not X, it’s Y”. We don’t demand that all our abstract nouns be quiet, or that all our verbs happen quietly. Maybe load-bearing is one of the good ones. Maybe (we say, in whispers, hardly daring to hope) we can use it without Sam Kriss coming to our house and killing us [ https://substack.com/redirect/212141ef-e63f-4ff8-83b2-66367ce52436?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw ].
+
+Unsubscribe https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cuYXN0cmFsY29kZXh0ZW4uY29tL2FjdGlvbi9kaXNhYmxlX2VtYWlsP3Rva2VuPWV5SjFjMlZ5WDJsa0lqb3pNamczTWpBekxDSndiM04wWDJsa0lqb3lNamN6TVRVeE5ESXNJbWxoZENJNk1UYzVOelUwTnpRek5Dd2laWGh3SWpveE9ESTVNRGd6TkRNMExDSnBjM01pT2lKd2RXSXRPRGt4TWpBaUxDSnpkV0lpT2lKa2FYTmhZbXhsWDJWdFlXbHNJbjAuSUNERm5VeTVLRi1wVjhlcHdrbi0zYXdPSmp6a2trZ0FsUVg4UEV5QXdIMCIsInAiOjIyNzMxNTE0MiwicyI6ODkxMjAsImYiOmZhbHNlLCJ1IjozMjg3MjAzLCJpYXQiOjE3OTc1NDc0MzQsImV4cCI6MjExMzEyMzQzNCwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.36kCv_qPnnsO9qJiWNJC_HwZAT7-4DlhxqF8oC3v58s?
+
+---
+
+## Links found in email
+
+- https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cuYXN0cmFsY29kZXh0ZW4uY29tL3AvbG9hZC1iZWFyaW5nP3V0bV9jYW1wYWlnbj1lbWFpbC1wb3N0JnI9MXlnZjcmdG9rZW49ZXlKMWMyVnlYMmxrSWpvek1qZzNNakF6TENKd2IzTjBYMmxrSWpveU1qY3pNVFV4TkRJc0ltbGhkQ0k2TVRjNU56VTBOelF6TkN3aVpYaHdJam94T0RBd01UTTVORE0wTENKcGMzTWlPaUp3ZFdJdE9Ea3hNakFpTENKemRXSWlPaUp3YjNOMExYSmxZV04wYVc5dUluMC5LYmFwVHpOblZES3BKbGtVQ2R4OFZVeE42M01HWDdCYW9wTmRPTDBSRVk4IiwicCI6MjI3MzE1MTQyLCJzIjo4OTEyMCwiZiI6ZmFsc2UsInUiOjMyODcyMDMsImlhdCI6MTc5NzU0NzQzNCwiZXhwIjoyMTEzMTIzNDM0LCJpc3MiOiJwdWItMCIsInN1YiI6ImxpbmstcmVkaXJlY3QifQ.d1s0XpReohNt5Xj9xHDjdtuGyEQ-Zn_Eq5suxD_94Og?
+- https://substack.com/app-link/post?publication_id=89120&post_id=227315142&utm_source=post-email-title&utm_campaign=email-post-title&isFreemail=false&r=1ygf7&token=eyJ1c2VyX2lkIjozMjg3MjAzLCJwb3N0X2lkIjoyMjczMTUxNDIsImlhdCI6MTc5NzU0NzQzNCwiZXhwIjoxODAwMTM5NDM0LCJpc3MiOiJwdWItODkxMjAiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.KbapTzNnVDKpJlkUCdx8VUxN63MGX7BaopNdOL0REY8
+- https://substack.com/@astralcodexten
+- https://substack.com/app-link/post?publication_id=89120&post_id=227315142&utm_source=substack&isFreemail=false&submitLike=true&token=eyJ1c2VyX2lkIjozMjg3MjAzLCJwb3N0X2lkIjoyMjczMTUxNDIsInJlYWN0aW9uIjoi4p2kIiwiaWF0IjoxNzk3NTQ3NDM0LCJleHAiOjE4MDAxMzk0MzQsImlzcyI6InB1Yi04OTEyMCIsInN1YiI6InJlYWN0aW9uIn0.ry1maM2-s93Uu3arrzc6a5GjlSi2DcQiibd5Vd1G3jo&utm_medium=email&utm_campaign=email-reaction&r=1ygf7
+- https://substack.com/app-link/post?publication_id=89120&post_id=227315142&utm_source=substack&utm_medium=email&isFreemail=false&comments=true&token=eyJ1c2VyX2lkIjozMjg3MjAzLCJwb3N0X2lkIjoyMjczMTUxNDIsImlhdCI6MTc5NzU0NzQzNCwiZXhwIjoxODAwMTM5NDM0LCJpc3MiOiJwdWItODkxMjAiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.KbapTzNnVDKpJlkUCdx8VUxN63MGX7BaopNdOL0REY8&r=1ygf7&utm_campaign=email-half-magic-comments&action=post-comment&utm_source=substack&utm_medium=email
+- https://substack.com/app-link/post?publication_id=89120&post_id=227315142&utm_source=substack&utm_medium=email&utm_content=share&utm_campaign=email-share&action=share&triggerShare=true&isFreemail=false&r=1ygf7&token=eyJ1c2VyX2lkIjozMjg3MjAzLCJwb3N0X2lkIjoyMjczMTUxNDIsImlhdCI6MTc5NzU0NzQzNCwiZXhwIjoxODAwMTM5NDM0LCJpc3MiOiJwdWItODkxMjAiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.KbapTzNnVDKpJlkUCdx8VUxN63MGX7BaopNdOL0REY8
+- https://open.substack.com/pub/astralcodexten/p/load-bearing?utm_source=substack&utm_medium=email&utm_campaign=email-restack-comment&action=restack-comment&r=1ygf7&token=eyJ1c2VyX2lkIjozMjg3MjAzLCJwb3N0X2lkIjoyMjczMTUxNDIsImlhdCI6MTc5NzU0NzQzNCwiZXhwIjoxODAwMTM5NDM0LCJpc3MiOiJwdWItODkxMjAiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.KbapTzNnVDKpJlkUCdx8VUxN63MGX7BaopNdOL0REY8&utm_source=substack&utm_medium=email
+- https://open.substack.com/pub/astralcodexten/p/load-bearing?utm_source=email&redirect=app-store-no-desktop&inbox=true&utm_campaign=email-read-in-app
+- https://substack.com/redirect/ad14dbf5-cc3a-464f-a4f1-610f1fa5c4cb?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substack.com/redirect/c20f9859-e4c1-4091-8d91-4c57505a6e40?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substack.com/redirect/212141ef-e63f-4ff8-83b2-66367ce52436?j=eyJ1IjoiMXlnZjcifQ.KOUIeBfeCRzhIwFnKXyQigR4j0VpF-SZzascYhSZunw
+- https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly93d3cuYXN0cmFsY29kZXh0ZW4uY29tL2FjdGlvbi9kaXNhYmxlX2VtYWlsP3Rva2VuPWV5SjFjMlZ5WDJsa0lqb3pNamczTWpBekxDSndiM04wWDJsa0lqb3lNamN6TVRVeE5ESXNJbWxoZENJNk1UYzVOelUwTnpRek5Dd2laWGh3SWpveE9ESTVNRGd6TkRNMExDSnBjM01pT2lKd2RXSXRPRGt4TWpBaUxDSnpkV0lpT2lKa2FYTmhZbXhsWDJWdFlXbHNJbjAuSUNERm5VeTVLRi1wVjhlcHdrbi0zYXdPSmp6a2trZ0FsUVg4UEV5QXdIMCIsInAiOjIyNzMxNTE0MiwicyI6ODkxMjAsImYiOmZhbHNlLCJ1IjozMjg3MjAzLCJpYXQiOjE3OTc1NDc0MzQsImV4cCI6MjExMzEyMzQzNCwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.36kCv_qPnnsO9qJiWNJC_HwZAT7-4DlhxqF8oC3v58s?
+- https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9zdWJzdGFjay5jb20vc2lnbnVwP3V0bV9zb3VyY2U9c3Vic3RhY2smdXRtX21lZGl1bT1lbWFpbCZ1dG1fY29udGVudD1mb290ZXImdXRtX2NhbXBhaWduPWF1dG9maWxsZWQtZm9vdGVyJmZyZWVTaWdudXBFbWFpbD1jbWF0ZWN1bkBnbWFpbC5jb20mcj0xeWdmNyIsInAiOjIyNzMxNTE0MiwicyI6ODkxMjAsImYiOmZhbHNlLCJ1IjozMjg3MjAzLCJpYXQiOjE3OTc1NDc0MzQsImV4cCI6MjExMzEyMzQzNCwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.rTpE_lZkoG83kiJJgyfnWACo19z81UUElDzet_OBHDk?
