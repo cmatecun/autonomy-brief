@@ -1,0 +1,52 @@
+---
+source: astral-codex-ten
+from: Astral Codex Ten <astralcodexten@substack.com>
+subject: "Thank you for a year of supporting Astral Codex Ten"
+date: 2026-12-25T14:08:42.000Z
+extracted: 2026-12-26T14:08:11.545Z
+---
+
+# Thank you for a year of supporting Astral Codex Ten
+
+**From:** Astral Codex Ten <astralcodexten@substack.com>  
+**Date:** 2026-12-25T14:08:42.000Z
+
+---
+
+Email from Substack
+  
+
+[image: Astral Codex Ten]
+Thank you for a year of supporting Astral Codex Ten
+
+Hi Chase,
+This is just a friendly reminder that your subscription to Astral Codex Ten 
+<https://email.mg-d0.substack.com/c/eJx0kL1y6yAQRp9GdNYgkEAqKG7j12AWWMlcC1D4ieI8fcZOkxSpd_acM5-FilvKD9UOm4KP2yVjxBP2S0zVWyROCQ7r5AiqQS4zo1IyRjCA3_WGETNUdBrqj-vER3JTKJDjKqYZ5hGFoHyahKWWThIko24hXjHKxMDYNIx0HlnPe0EXuVhj1pFzOfC1Hx6fby2b_91Iw3ZxtC_NlAr23tsUiC96zfhqUTU3JLu61XqUjv_r2LVj1_M8eyg1w26Tw4-K8fWXDoy6ZrB3Hzdd2nFkLAWdIkcz2qYQWvT1oTGC2dF9s49mdm-h-hS1d2peBkZJVjZARdtiN9LtGfISlGZcCuCj-m0n9c-dW8H85HI2S0Y5eVfsKwAA__8zKItj> 
+for cmatecun@gmail.com will renew in 6 days so you can continue to enjoy 
+your subscriber benefits.
+Over the past year, your paid subscription unlocked 33 subscriber-only 
+posts from Astral Codex Ten.
+Your annual subscription will renew on December 31, 2026.
+Thanks again for your continued support of Astral Codex Ten.
+See what’s new 
+<https://email.mg-d0.substack.com/c/eJx00L2ymzAQBeCnQZ0ZscIgChVp_BrMslph5SKJ6OcS5-kzvmmSIvXOnvPNIay8p_wy7aQUfNxvmSNfeNxiqp5YWDMpdHcr2AzzokHOM4DggP5Yd46csbJdsf51vatRPI3SwKNelLs7PS12UJJmXJbJkdbgZhLegIRpALgPo9Qj9Kqf5DIvtG1uVGoelOuH168fLW_fu1GG_WZlX9pWKtJHTykIX1aX-ctiam4sDvOs9Syd-tbBo4PHdV09lprxoGT5Z-X4_uvggZme_pNFOjmuNSN9-LivpZ1n5lLYGnG2baUUQou-vlaOuB1s_7ScbTs8YfUprt4avQwgRTYUsDK12I1yf5O-iKVtNgX00fzrEPW_i7fC-Z2rQM8glfg08DsAAP__qs-O_w>
+Manage subscription 
+<https://email.mg-d0.substack.com/c/eJx00L2y2yAQBeCnEZ01sMj6KSjS-DU0C6x0yRWgwBLFefqMnSYpbr2z53xzHDLtuTxNO12OIe23QokuPG4pc3AkvBk1bncvyKhpmUFOE4CgiOFYd0pUkMmvyP9c73oQH2bTdli8Xpwal_E-aK8twraoUc1qQyQRDEgYFcBdDXIeoNf9KJdpcdZug9aT0luvnr9_tGK_d4OM-83LvjZbGd1n73IUoa5bobfFcGkkDvPBfNZOf-vg0cHjuq4eKxc8XPb0iym9_jp4oHO5JRb5pLRyQfcZ0r7Wdp6FaiVvxNns6nKMLQV-rpTQHuT_tpzNHsEhh5zW4M28KJCiGBeRybXUDXJ_kd7E2qzPEUMy_zsEf7l4q1ReuRrmCaQWPw38CQAA__8AYY9I>
+
+Need help changing your payment details? See detailed steps 
+<https://email.mg-d0.substack.com/c/eJx0kTuu3DAMRVdjdTJkyt9CRRojWYWhD-1RniU5EpWJs_pgJk1SvI4AwctzcK0mPFK-Vb1sCj4ePGPEpz55TOQtMqdGqffBMVTdtMwgpgmAYdD-3A6MmDWh2zT9sx1kzx7KOrF0TprFWivlDsugl8kYO-OwIPSaeQUCxg5g6Hox99DKdhTLtFhj9l7KqZN7292_f9Rsvje9CAd3oi3VFNL2o7UpMF-2PeObRVGuyE71ILpKI780sDawlnpdKdN_Vw2sD9vAipHX0sCqM3l74muUoxBy6ud5lMC_pid3iX_j9XKakIebX_oOGIn7uKccNPkUOUsXxo2yth8-HtvrY8ZS0Cl2VbPZFEKNnu4NozYnur-gVzWnt--EzTs1Lx0IlpUNmtDW2PTieFm9LUs1LgXto9KFsj5tcviLMDL6tLRaML9yJcwTCMl-KvgTAAD__5NNpTU>
+.
+
+© 2026 Scott Alexander
+548 Market Street PMB 72296, San Francisco, CA 94104
+183
+  
+
+---
+
+## Links found in email
+
+- https://email.mg-d0.substack.com/c/eJx0kL1y6yAQRp9GdNYgkEAqKG7j12AWWMlcC1D4ieI8fcZOkxSpd_acM5-FilvKD9UOm4KP2yVjxBP2S0zVWyROCQ7r5AiqQS4zo1IyRjCA3_WGETNUdBrqj-vER3JTKJDjKqYZ5hGFoHyahKWWThIko24hXjHKxMDYNIx0HlnPe0EXuVhj1pFzOfC1Hx6fby2b_91Iw3ZxtC_NlAr23tsUiC96zfhqUTU3JLu61XqUjv_r2LVj1_M8eyg1w26Tw4-K8fWXDoy6ZrB3Hzdd2nFkLAWdIkcz2qYQWvT1oTGC2dF9s49mdm-h-hS1d2peBkZJVjZARdtiN9LtGfISlGZcCuCj-m0n9c-dW8H85HI2S0Y5eVfsKwAA__8zKItj
+- https://email.mg-d0.substack.com/c/eJx00L2ymzAQBeCnQZ0ZscIgChVp_BrMslph5SKJ6OcS5-kzvmmSIvXOnvPNIay8p_wy7aQUfNxvmSNfeNxiqp5YWDMpdHcr2AzzokHOM4DggP5Yd46csbJdsf51vatRPI3SwKNelLs7PS12UJJmXJbJkdbgZhLegIRpALgPo9Qj9Kqf5DIvtG1uVGoelOuH168fLW_fu1GG_WZlX9pWKtJHTykIX1aX-ctiam4sDvOs9Syd-tbBo4PHdV09lprxoGT5Z-X4_uvggZme_pNFOjmuNSN9-LivpZ1n5lLYGnG2baUUQou-vlaOuB1s_7ScbTs8YfUprt4avQwgRTYUsDK12I1yf5O-iKVtNgX00fzrEPW_i7fC-Z2rQM8glfg08DsAAP__qs-O_w
+- https://email.mg-d0.substack.com/c/eJx00L2y2yAQBeCnEZ01sMj6KSjS-DU0C6x0yRWgwBLFefqMnSYpbr2z53xzHDLtuTxNO12OIe23QokuPG4pc3AkvBk1bncvyKhpmUFOE4CgiOFYd0pUkMmvyP9c73oQH2bTdli8Xpwal_E-aK8twraoUc1qQyQRDEgYFcBdDXIeoNf9KJdpcdZug9aT0luvnr9_tGK_d4OM-83LvjZbGd1n73IUoa5bobfFcGkkDvPBfNZOf-vg0cHjuq4eKxc8XPb0iym9_jp4oHO5JRb5pLRyQfcZ0r7Wdp6FaiVvxNns6nKMLQV-rpTQHuT_tpzNHsEhh5zW4M28KJCiGBeRybXUDXJ_kd7E2qzPEUMy_zsEf7l4q1ReuRrmCaQWPw38CQAA__8AYY9I
+- https://email.mg-d0.substack.com/c/eJx0kTuu3DAMRVdjdTJkyt9CRRojWYWhD-1RniU5EpWJs_pgJk1SvI4AwctzcK0mPFK-Vb1sCj4ePGPEpz55TOQtMqdGqffBMVTdtMwgpgmAYdD-3A6MmDWh2zT9sx1kzx7KOrF0TprFWivlDsugl8kYO-OwIPSaeQUCxg5g6Hox99DKdhTLtFhj9l7KqZN7292_f9Rsvje9CAd3oi3VFNL2o7UpMF-2PeObRVGuyE71ILpKI780sDawlnpdKdN_Vw2sD9vAipHX0sCqM3l74muUoxBy6ud5lMC_pid3iX_j9XKakIebX_oOGIn7uKccNPkUOUsXxo2yth8-HtvrY8ZS0Cl2VbPZFEKNnu4NozYnur-gVzWnt--EzTs1Lx0IlpUNmtDW2PTieFm9LUs1LgXto9KFsj5tcviLMDL6tLRaML9yJcwTCMl-KvgTAAD__5NNpTU
